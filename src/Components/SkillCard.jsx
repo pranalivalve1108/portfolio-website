@@ -5,8 +5,10 @@ import './Skills.css'
 const SkillCard = ({skillName, skillUrl}) =>{
     return(
         <div className="skill">
-            <img src={skillUrl} alt="skill-logo"></img>
-            <p>{skillName}</p>
+            {/* <img src={skillUrl} alt="skill-logo"></img> */}
+            <p>{skillName}</p> 
+
+            
         </div>
     )
 };  

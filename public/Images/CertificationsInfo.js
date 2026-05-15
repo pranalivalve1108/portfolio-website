@@ -1,5 +1,41 @@
 export const certificationsInfo = [
     { 
+        certificationName: 'Complete AI Engineer Bootcamp',
+        issuedOn: 'February, 2026',
+        issuingOrganization: 'Udemy',
+        imageUrl: '/Images/udemy-logo.png',        
+        credentialUrl: 'https://drive.google.com/file/d/1WZyIkf8LZjEs3MUueiKVJG4Iu3ZT3Xgo/view?usp=sharing'
+    },
+    { 
+        certificationName: 'Generative AI Foundations',
+        issuedOn: 'January, 2026',
+        issuingOrganization: 'UpGrad',
+        imageUrl: '/Images/UpGrad.png',        
+        credentialUrl: 'https://drive.google.com/file/d/1CEBo59maGZxejlkCLcmf7PiQ8urA9D1c/view?usp=sharing'
+    },
+    { 
+        certificationName: 'SQL Basics',
+        issuedOn: 'May, 2026',
+        issuingOrganization: 'Hackerrank',
+        imageUrl: '/Images/Hackerrank1.png',        
+        credentialUrl: 'https://drive.google.com/file/d/1FOn0y2lIqr9vI1k3CtZnRkuux9pgs0Zf/view?usp=sharing'
+    },
+    { 
+        certificationName: 'Data Analyst Bootcamp',
+        issuedOn: 'March, 2026',
+        issuingOrganization: 'Udemy',
+        imageUrl: '/Images/udemy-logo.png',        
+        credentialUrl: 'https://drive.google.com/file/d/1R48S9X2JOuC1L4OehEwY-1ewJGrqjUI9/view?usp=sharing'
+    },
+    { 
+        certificationName: 'Data Science & Analytics',
+        issuedOn: 'January, 2026',
+        issuingOrganization: 'HP Foundation',
+        imageUrl: '/Images/HP.png',        
+        credentialUrl: 'https://drive.google.com/file/d/1Mk7_i_tGIkTOFmj7s0txHYygseoK3BVN/view?usp=sharing'
+    },
+    
+    { 
         certificationName: 'Full Stack Developement with Python',
         issuedOn: 'January, 2022',
         issuingOrganization: 'V3 Data Solutions',

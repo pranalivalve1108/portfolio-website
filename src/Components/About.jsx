@@ -15,13 +15,18 @@ function About() {
   return (
     <div className="section-container">
       <Header Heading="About Me"
-      subHeading="I am a recently graduated with a degree in COMPUTER ENGINEERING from Pune University with 8.88 cgpa.
-                I am particularly passionate about technology & problem solving.
-                During my academic journey, I gained a strong knowledge in various programming languages like JAVA, PYTHON & JAVASCRIPT
-                also I have hands-on experience with web development technologies such as HTML, CSS, BOOTSTRAP & REACT.
-                I also have a basic understanding of DATA STRUCTURE & ALGORITHMS, which has helped me to approach problems more efficiently
-                & design better solutions. I have worked on several personal projects that have allowed me to apply my knowledge in practical scenarios, improving my teamwork
-                & communication skills, also I am eager to continue learning & growing in the software development field."/>
+      subHeading="Detail-oriented and passionate professional with hands-on learning experience in data 
+      analysis, artificial intelligence, machine learning, prompt engineering, and 
+      full-stack development. Skilled in Python, SQL, Machine Learning, Deep Learning, Data Visualization, 
+      Generative AI, Power BI, Excel, Django, Flask, React.js, REST APIs, MySQL, 
+      PostgreSQL, Git, HTML, CSS, and JavaScript. Experienced in building AI-powered applications, 
+      predictive models, interactive dashboards, and scalable web solutions using modern technologies.
+      Completed educational internships in software development and Python full-stack development, gaining 
+      practical exposure to backend development, database management, API integration, debugging, automation, 
+      and performance optimization through real-world projects and hands-on learning. Strong understanding 
+      of data cleaning, exploratory data analysis (EDA), NLP basics, statistical analysis, and software 
+      development lifecycle (SDLC) with strong analytical thinking, problem-solving, and continuous 
+      learning abilities."/>
 
             <div className="education-accordian accordian-alignment">
             <Accordion className="accordians" style={{backgroundColor: "#84b4f7"}}>
@@ -92,7 +97,8 @@ function About() {
                                 Known Languages: <i>English, Hindi, Marathi</i>
                             </h2>
                             <h2 className="about-sub-head ">
-                            Interpersonal Skills: <i>Hard Work, Dedication, Quick learner, Friendly nature</i>
+                            Interpersonal Skills: <i> Problem-Solving, Analytical Thinking, Communication Skills, Team Collaboration
+                            </i>
                             </h2>
                         </div>
                         </Typography>

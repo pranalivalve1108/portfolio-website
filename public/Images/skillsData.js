@@ -1,51 +1,81 @@
 
 export const skillList = [
     {
-        skillName: 'Java',
-        skillUrl: '/Images/java.png',
+        skillName: '💻 Python'
     },
     {
-        skillName: 'Python',
-        skillUrl: '/Images/python.png',
+        skillName: '🗄️ SQL'
     },
     {
-        skillName: 'MySQL',
-        skillUrl: '/Images/mysql.png',
+        skillName: '🤖 ML',
     },
     {
-        skillName: 'HTML',
-        skillUrl: '/Images/html.png',
+        skillName: '🧠 DL',
     },
     {
-        skillName: 'CSS',
-        skillUrl: '/Images/css.png',
+        skillName: '✨ AI',
     },
     {
-        skillName: 'Bootstarp',
-        skillUrl: '/Images/bootstarp.png',
+        skillName: '⚡ Gen AI',
     },
     {
-        skillName: 'JavaScript',
+        skillName: '📝 Prompt Engi',
         skillUrl: '/Images/js.png',
     },
     {
-        skillName: 'GitHub',
+        skillName: '🗣️ NLP',
         skillUrl: '/Images/Github.png',
     },
     {
-        skillName: 'React',
+        skillName: '📊 Data Analysis',
         skillUrl: '/Images/react.png',
     },
     {
-        skillName: 'Django',
-        skillUrl: '/Images/django.png',
-    },
-    {
-        skillName: 'AWS',
+        skillName: '🔍 EDA',
         skillUrl: '/Images/aws.png',
     },
     {
-        skillName: 'C++',
+        skillName: '⚙️ Feature Engi',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '📉 Statistics',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '📊 Power BI',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '📑 Excel',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '🛢️ MySQL',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '🐘 PostgreSQL',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '🚀 Django',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '☕ Java',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '📄 HTML5',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '🎨 CSS3',
+        skillUrl: '/Images/c++.png',
+    },
+    {
+        skillName: '🅱️ Bootstrap',
         skillUrl: '/Images/c++.png',
     },
 ];

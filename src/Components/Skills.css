@@ -9,7 +9,7 @@
 .skill{
     display: flex;
     flex-direction: column;
-    width: 150px;
+    width: 170px;
     align-items: center;
     margin-bottom: 20px;
 }
